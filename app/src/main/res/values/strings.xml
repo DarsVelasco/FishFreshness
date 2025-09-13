@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">FreshScan</string>
+    <string name="freshscan">FreshScan</string>
+    <string name="Ai_Powered_Description">AI-powered fish freshness detection</string>
+    <string name="quick_scan">Quick Scan\nInstant freshness analysis</string>
+    <string name="ai_powered">AI Powered\nAdvanced computer vision</string>
+    <string name="accurate_results">Accurate Results\n95% accuracy rate</string>
+    <string name="start_scanning">Start Scanning</string>
+    <string name="scan_instruction">Point your camera at fish to analyze freshness</string>
+</resources>
